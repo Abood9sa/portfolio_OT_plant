@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Your Name | Instrumentation to OT/ICS Security</title>
+<meta name="description" content="Portfolio of an instrumentation technician moving into OT/ICS cybersecurity: home-lab projects, certifications in progress, and skills.">
+<style>
+:root{--bg:#f6f7ff;--card:#fff;--ink:#1c2340;--mute:#5d6783;--line:#e0e5f5;--a:#5b45d6;--b:#0d9488;--c:#ea580c;--r:18px;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#12152a;--card:#1b2040;--ink:#f0f2ff;--mute:#aab3d1;--line:#303860;--a:#a898ff;--b:#4fd1c0;--c:#fb923c}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:860px;margin:0 auto;padding:16px}
+header{background:linear-gradient(115deg,#4338ca,#6d28d9 55%,#be185d);color:#fff;border-radius:24px;padding:34px 26px;margin-bottom:22px}
+header p{margin:6px 0;opacity:.95}h1{font-size:clamp(28px,6vw,42px);line-height:1.15;margin:0 0 6px}
+h2{font-size:1.2rem;margin:28px 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;margin-bottom:12px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{background:color-mix(in srgb,var(--a) 12%,var(--card));color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:.9rem}
+.badge{display:inline-block;font-size:.75rem;font-weight:700;border-radius:99px;padding:2px 10px;margin-bottom:8px;background:color-mix(in srgb,var(--c) 18%,var(--card));color:var(--ink)}
+.badge.done{background:color-mix(in srgb,var(--b) 22%,var(--card))}
+.card h3{margin:0 0 6px;font-size:1.05rem}.card p{margin:6px 0;color:var(--mute);font-size:.95rem}
+.card dl{margin:8px 0 0;font-size:.9rem}.card dt{font-weight:700;margin-top:6px}.card dd{margin:0;color:var(--mute)}
+.note{border-left:5px solid var(--b);padding:10px 14px;background:var(--card);border-radius:10px;color:var(--mute);font-size:.92rem}
+a{color:var(--a)}footer{color:var(--mute);font-size:.85rem;margin:28px 0 10px;text-align:center}
+</style>
+</head>
+<body>
+<main>
+<!-- HOW TO EDIT: replace every "Your Name", "YOUR-USERNAME" and "Coming soon" text. Keep statuses honest. -->
+<header>
+<h1>Your Name</h1>
+<p><strong>Instrumentation technician moving into OT/ICS cybersecurity</strong></p>
+<p>Saudi Arabia · Building industrial-network security skills in a home lab</p>
+</header>
+
+<section>
+<h2>About</h2>
+<div class="card"><p style="color:var(--ink)">I am finishing an Instrumentation diploma (May 2027) and a Cybersecurity diploma. I combine field knowledge of control loops, PLCs and instruments with network security skills, and I practise on my own isolated lab. This page lists what I have built and what I am working towards.</p></div>
+<p class="note">All labs run on my own virtual machines. No employer data, screenshots or configurations are published here.</p>
+</section>
+
+<section>
+<h2>Skills</h2>
+<div class="chips">
+<span class="chip">4–20 mA loops and field instruments</span><span class="chip">PLC basics (Ladder Logic)</span><span class="chip">Modbus TCP</span><span class="chip">Cisco networking (CCNA in progress)</span><span class="chip">VLANs and ACLs</span><span class="chip">Linux and Bash</span><span class="chip">Python (basics)</span><span class="chip">Nmap and Wireshark</span><span class="chip">Risk registers</span><span class="chip">Technical English</span>
+</div>
+</section>
+
+<section>
+<h2>Certifications</h2>
+<div class="grid">
+<div class="card"><span class="badge">In progress · Apr 2027</span><h3>Cisco CCNA</h3><p>Networking, VLANs, routing, security and automation basics.</p></div>
+<div class="card"><span class="badge">Planned · Jul 2027</span><h3>EC-Council CEH</h3><p>Ethical hacking methodology.</p></div>
+<div class="card"><span class="badge">Planned · Oct 2027</span><h3>CompTIA Security+</h3><p>General security fundamentals.</p></div>
+<div class="card"><span class="badge">Planned · Nov 2027</span><h3>Cisco OT Security (OTSEC)</h3><p>Industrial network security.</p></div>
+</div>
+<p class="note">Change a badge to "Earned" (class: badge done) only after you pass the exam. Do not list a certificate you have not earned.</p>
+</section>
+
+<section>
+<h2>Projects</h2>
+<div class="grid">
+<div class="card"><span class="badge">Coming soon</span><h3>1. Nmap scan of an isolated lab</h3><p>Scan a deliberately vulnerable VM and explain every open service.</p><dl><dt>Tools</dt><dd>Kali, DVWA, Nmap</dd><dt>Result</dt><dd>Write what you found and what you learned.</dd></dl><p><a href="https://github.com/YOUR-USERNAME">Write-up on GitHub</a></p></div>
+<div class="card"><span class="badge">Coming soon</span><h3>2. Vulnerability scan and fixes</h3><p>Rank findings by severity and fix three of them.</p><dl><dt>Tools</dt><dd>OpenVAS or Nessus Essentials</dd><dt>Result</dt><dd>Before and after scan comparison.</dd></dl><p><a href="https://github.com/YOUR-USERNAME">Write-up on GitHub</a></p></div>
+<div class="card"><span class="badge">Coming soon</span><h3>3. VLANs and inter-VLAN routing</h3><p>Segment a small campus network and restrict traffic with ACLs.</p><dl><dt>Tools</dt><dd>Cisco Packet Tracer</dd><dt>Result</dt><dd>Network diagram and tested configuration.</dd></dl><p><a href="https://github.com/YOUR-USERNAME">Write-up on GitHub</a></p></div>
+<div class="card"><span class="badge">Coming soon</span><h3>4. Wireshark capture analysis</h3><p>Read a saved capture and explain what normal traffic looks like.</p><dl><dt>Tools</dt><dd>Wireshark, Python</dd><dt>Result</dt><dd>Protocol summary and notes.</dd></dl><p><a href="https://github.com/YOUR-USERNAME">Write-up on GitHub</a></p></div>
+<div class="card"><span class="badge">Coming soon</span><h3>5. Modbus lab and Purdue model</h3><p>Connect a simulated PLC to a SCADA screen and map the network by Purdue level.</p><dl><dt>Tools</dt><dd>OpenPLC, ScadaBR, Wireshark</dd><dt>Result</dt><dd>Zone diagram and Modbus traffic notes.</dd></dl><p><a href="https://github.com/YOUR-USERNAME">Write-up on GitHub</a></p></div>
+<div class="card"><span class="badge">Coming soon</span><h3>6. OT security assessment (capstone)</h3><p>Assess a virtual mini plant: assets, risks, and segmentation recommendations.</p><dl><dt>Tools</dt><dd>Nmap, risk register, IEC 62443 concepts</dd><dt>Result</dt><dd>A 4 to 6 page report.</dd></dl><p><a href="https://github.com/YOUR-USERNAME">Write-up on GitHub</a></p></div>
+</div>
+</section>
+
+<section>
+<h2>Contact</h2>
+<div class="card"><p style="color:var(--ink)">GitHub: <a href="https://github.com/YOUR-USERNAME">github.com/YOUR-USERNAME</a><br>LinkedIn: <a href="https://www.linkedin.com/in/YOUR-PROFILE">linkedin.com/in/YOUR-PROFILE</a></p></div>
+</section>
+<footer>Updated 2027 · Personal learning portfolio</footer>
+</main>
+</body>
+</html>
